@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#230d24">
+<title>نونو، ليكي مفاجأة ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:22px 14px 36px;display:flex;justify-content:center;align-items:center;
+font-family:Tahoma,Arial,sans-serif;color:#fff;background:radial-gradient(circle at 50% 0,#713050,#32132f 48%,#130b20)}
+.hearts{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+.heart{position:absolute;bottom:-35px;color:#ff9cbe;opacity:.75;animation:float linear forwards}
+@keyframes float{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+.card{width:min(100%,540px);text-align:center;padding:28px 19px;border:1px solid #ffffff38;border-radius:27px;
+background:#ffffff12;backdrop-filter:blur(10px);box-shadow:0 18px 60px #0007}
+.kicker{color:#ffc3d9;font-size:13px;letter-spacing:1.5px}
+h1{font-size:clamp(32px,8vw,46px);margin:12px 0;color:#ffe0eb}
+.intro{line-height:1.9;color:#f8dce7;margin:8px auto 20px}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:18px 0}
+.unit{padding:12px 4px;border-radius:14px;background:#ffffff18;border:1px solid #ffffff20}
+.num{display:block;font-size:clamp(22px,6vw,30px);font-weight:bold;font-variant-numeric:tabular-nums}
+.unit small{font-size:11px;color:#ffc3d9}
+.love{font-size:22px;font-weight:bold;color:#ffd4e3;margin:18px 0 24px;text-shadow:0 2px 14px #ff6fa4}
+.panel{padding:19px 15px;background:#fff;color:#54213c;border-radius:20px;margin-top:18px}
+.panel h2{margin:0 0 10px;color:#bf326f;font-size:21px}
+.panel p{line-height:1.8;margin:8px 0 14px}
+input{width:100%;padding:14px;border:1px solid #e8b5cb;border-radius:12px;font:16px Tahoma,Arial,sans-serif;color:#54213c;background:#fff}
+button{border:0;border-radius:999px;padding:14px 20px;margin-top:12px;background:linear-gradient(90deg,#ff82ad,#df397b);
+color:white;font-size:15px;font-weight:bold;cursor:pointer;box-shadow:0 7px 20px #e83e8350}
+button:active{transform:scale(.98)}
+#error{color:#b21f58;min-height:22px;font-size:13px}
+#letter{display:none;text-align:right;line-height:2.05;margin-top:18px;padding:20px;border-radius:18px;background:#fff;color:#54213c;animation:show .7s ease}
+#letter h2{text-align:center;color:#c42e70}
+.sign{text-align:center;color:#c42e70;font-weight:bold}
+.song{display:block;text-decoration:none;margin:18px auto 0;padding:14px 18px;border-radius:999px;max-width:290px;
+background:#fff;color:#b82c68;font-weight:bold;border:1px solid #f3b7ce}
+.note{font-size:11px;color:#e9bfd0;margin-top:16px;line-height:1.7}
+@keyframes show{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+<main class="card">
+  <div class="kicker">رسالة اتعملت مخصوص ليكي ❤️</div>
+  <h1>يا نونو 🥹</h1>
+  <p class="intro">في يوم 6/9 اتولدت حكاية جميلة… ويمكن أجمل حاجة في اليوم ده إنك إنتِ فيه.</p>
+
+  <div class="countdown" aria-label="الوقت المتبقي لعيد ميلاد نونو">
+    <div class="unit"><span class="num" id="days">--</span><small>يوم</small></div>
+    <div class="unit"><span class="num" id="hours">--</span><small>ساعة</small></div>
+    <div class="unit"><span class="num" id="minutes">--</span><small>دقيقة</small></div>
+    <div class="unit"><span class="num" id="seconds">--</span><small>ثانية</small></div>
+  </div>
+  <div class="love">حبك للأبد يا نونو ❤️</div>
+
+  <section class="panel">
+    <h2>عندي ليكي مفاجأة 💌</h2>
+    <p>اكتبي عيد ميلادك هنا عشان تفتحي رسالتك</p>
+    <input id="birthday" type="date" aria-label="اكتبي تاريخ ميلادك هنا">
+    <button onclick="checkBirthday()">افتحي رسالتك يا نونو ❤️</button>
+    <div id="error" aria-live="polite"></div>
+  </section>
+
+  <section id="letter">
+    <h2>إلى نونو، أجمل صدفة في حياتي ❤️</h2>
+    كل سنة وإنتِ طيبة يا نونو، وكل سنة وإنتِ أجمل حاجة في أيامي. يمكن يوم 13/9 كان مجرد بداية كلامنا، بعد 3 شهور كنت بشوفك فيهم كل يوم في الشغل، لكن من اليوم ده بقيت أشوفك بشكل مختلف، وبقى لوجودك معنى حلو في يومي.
+
+    <br>مكنتش أعرف إن الأيام العادية اللي بنشوف فيها بعض ممكن تتحول لذكرى غالية بالشكل ده. ومن وقتها بقيتي حد ليه مكانة خاصة عندي، بتفاصيلك وضحكتك ودلعك وكل حاجة حلوة فيكي.
+
+    <br>يا نونو، أتمنى سنتك الجديدة تكون مليانة فرحة وراحة ونجاح، وتحققي كل اللي نفسك فيه. وأتمنى أكون دايمًا سبب في ابتسامتك، ونفضل نعمل ذكريات أحلى وأحلى.
+
+    <p class="sign">عيد ميلاد سعيد يا أجمل نونو 🎂❤️</p>
+    <p class="sign">13/9 بداية حكايتنا… و6/9 يوم ميلاد أجمل واحدة ❤️</p>
+    <p class="sign">بحبك للأبد 🥹</p>
+    <a class="song" href="https://www.youtube.com/results?search_query=%D8%AA%D8%A7%D9%85%D8%B1+%D8%AD%D8%B3%D9%86%D9%8A+%D8%A3%D8%BA%D8%A7%D9%86%D9%8A+%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3%D9%8A%D8%A9" target="_blank" rel="noopener">🎵 شغّلي أغنية رومانسية لتامر حسني</a>
+  </section>
+  <div class="note">العدّاد بيشتغل ويتحدّث كل ثانية طول ما الصفحة مفتوحة.<br>افتحي الأغنية بالضغط على الزر بعد ما تفتحي الرسالة ❤️</div>
+</main>
+<script>
+const target = new Date(2027, 8, 6, 0, 0, 0); // 6 September 2027
+function updateCountdown(){
+  const now = new Date();
+  let diff = Math.max(0, target.getTime() - now.getTime());
+  const d = Math.floor(diff/86400000);
+  const h = Math.floor(diff/3600000)%24;
+  const m = Math.floor(diff/60000)%60;
+  const s = Math.floor(diff/1000)%60;
+  document.getElementById('days').textContent=d;
+  document.getElementById('hours').textContent=h;
+  document.getElementById('minutes').textContent=m;
+  document.getElementById('seconds').textContent=s;
+}
+updateCountdown(); setInterval(updateCountdown,1000);
+
+function checkBirthday(){
+  const value=document.getElementById('birthday').value;
+  const error=document.getElementById('error');
+  if(value==='2007-09-06'){
+    error.textContent='';
+    document.getElementById('letter').style.display='block';
+    document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'start'});
+    for(let i=0;i<22;i++) setTimeout(makeHeart,i*100);
+  }else{
+    error.textContent=value ? 'راجعي التاريخ يا نونو ❤️' : 'اكتبي تاريخ ميلادك الأول يا نونو 🥰';
+  }
+}
+function makeHeart(){
+ const el=document.createElement('span');el.className='heart';
+ el.textContent=['❤','♡','💗','💕'][Math.floor(Math.random()*4)];
+ el.style.left=Math.random()*100+'%';el.style.fontSize=(16+Math.random()*17)+'px';
+ el.style.animationDuration=(6+Math.random()*5)+'s';
+ document.getElementById('hearts').appendChild(el);setTimeout(()=>el.remove(),11000);
+}
+setInterval(makeHeart,900);
+</script>
+</body>
+</html>
